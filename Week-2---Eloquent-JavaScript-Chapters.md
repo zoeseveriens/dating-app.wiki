@@ -1,4 +1,4 @@
-# **Chapter 13: JavaScript and the browser**
+## **Chapter 13: JavaScript and the browser**
 
 **Netwerken en internet**  
 Computernetwerken bestaan al sinds de jaren 50. Door kabels tussen twee of meerdere computers te plaatsen waar je vervolgens data doorheen laat stromen kun je wonderbaarlijke dingen doen. 
