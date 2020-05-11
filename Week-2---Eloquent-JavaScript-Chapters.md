@@ -19,3 +19,5 @@ Het World Wide Web is een set protocollen en formaten waarmee we webpagina’s i
 
 **HTML**  
 HTML staat voor Hypertext Markup Language en is een document format gebruikt voor webpagina’s. Het bevat tekst en tags die structuur geven aan de tekst. Een HTML document heeft een head en een body. De head bevat informatie over het document zelf en de body bevat bijvoorbeeld headings en paragraphs.
+
+Haverbeke, M. (2011). Eloquent JavaScript. Geraadpleegd van https://eloquentjavascript.net/13_browser.html
