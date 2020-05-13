@@ -1,2 +1,6 @@
 ## Job story  
-Wanneer ik iemand's foto tegen kom op de home pagina, wil ik meteen zien wat zijn of haar interesses zijn, zodat ik op basis daarvan kan bepalen of ik zijn of haar foto wil liken.
+Wanneer ik iemand's foto tegen kom op de home pagina, wil ik kunnen zien wat zijn of haar interesses zijn als ik op het profiel klik, zodat ik op basis daarvan kan bepalen of ik zijn of haar foto wil liken.
+
+## Wireframes
+![Wireframe 1](https://github.com/zoeseveriens/dating-app/blob/master/static/img/Wireframe-1.png)
+![Wireframe 2](https://github.com/zoeseveriens/dating-app/blob/master/static/img/Wireframe-2.png)
