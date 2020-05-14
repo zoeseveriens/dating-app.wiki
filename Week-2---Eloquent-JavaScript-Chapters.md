@@ -21,3 +21,56 @@ Het World Wide Web is een set protocollen en formaten waarmee we webpagina’s i
 HTML staat voor Hypertext Markup Language en is een document format gebruikt voor webpagina’s. Het bevat tekst en tags die structuur geven aan de tekst. Een HTML document heeft een head en een body. De head bevat informatie over het document zelf en de body bevat bijvoorbeeld headings en paragraphs.
 
 Haverbeke, M. (2011). Eloquent JavaScript. Geraadpleegd van https://eloquentjavascript.net/13_browser.html
+
+## **Chapter 14: The Document Object Model**
+
+**Trees**  
+We noemen een data structuur een tree wanneer het een branching structure heeft en een enkele goed gedefinieerde root. In het geval van de DOM dient document.documentElement als de root.
+Trees worden gebruikt om structuren zoals HTML documenten en programma’s te representeren en om gesorteerde datasets bij te houden. De DOM is een representatie van alle nodes die in je HTML zitten. Alle nodes hebben een node type, hierdoor weet de computer hoe de pagina opgebouwd moet worden. Elke DOM node object heeft een nodeType property die een code bevat die het type node identificeert. Elementen hebben code 1 wat staat voor de constante property Node.ELEMENT_NODE. Text nodes die een stukje tekst vertegenwoordigen in het document krijgen code 3 (Node.TEXT_NODE). Comments hebben code 8 (Node.COMMENT_NODE).
+
+**Moving through the tree**  
+DOM nodes bevatten links naar andere nabijgelegen nodes:
+
+![links](https://eloquentjavascript.net/img/html-links.svg)  
+Ook al laat het voorbeeld alleen 1 link van elk type zien, elke node heeft een parentNode die naar de node wijst waar het deel van is. Elke element node (node type 1) heeft ook een childNodes property die verwijst naar een arrayachtig object dat de children bevat. Je zou door de hele tree kunnen bewegen met alleen deze parent en child links, maar JavaScript geeft toegang tot meerdere handige links.  
+`firstChild`: wijst naar het eerste child element  
+`lastChild`: wijst naar het laatste child element  
+`previousSibling`: wijst naar de vorige node (zijn nodes van dezelfde parent die meteen voor of na de node komen)  
+`nextSibling`: wijst naar de volgende node  
+
+**Finding elements**  
+Op deze manier kun je de eerste link in een document vinden:
+
+`Let link = document.body.hetElementsByTagName( “a” )[0];`
+`console.log(link.href);`
+
+Alle element nodes hebben een `getElementsByTagName` methode die alle elementen verzamelt met de gegeven tag name die afstammelingen zijn van die node en worden in een array-achtig object gereturnd.
+
+Om een specifieke single node te vinden kun je het een id geven en gebruik je het `document.getElementById`.
+
+`<p>My ostrich Gertrude:</p>`
+`<p><img id="gertrude" src="img/ostrich.png"></p>`
+
+`<script>`
+  `let ostrich = document.getElementById("gertrude");`
+  `console.log(ostrich.src);`
+`</script>`
+
+Een derde methode is de getElementsByClassName en is het zelfde als getElementsById,  alleen wordt er gezocht op classes.
+
+**Changing the document**  
+Bijna alles van de DOM structuur kan veranderd worden. Nodes hebben een remove methode om ze van de huidige parent node te verwijderen. Om een child node toe te voegen aan een element node gebruik je `appendChild`, het wordt dan aan het einde van de lijst met children gezet. Door `insertBefore` te gebruiken kun je een child die je als eerste argument hebt opgegeven voor een ander child zetten die je als tweede argument hebt opgegeven
+
+In code ziet dat er zo uit:  
+`<p>One</p>`  
+`<p>Two</p>`  
+`<p>Three</p>`  
+
+`<script>`
+  `let paragraphs = document.body.getElementsByTagName("p");`
+  `document.body.insertBefore(paragraphs[2], paragraphs[0]);`
+`</script>`
+
+Een node kan maar op 1 plek in het document bestaan. In het voorbeeld hierboven wordt P three eerst verwijderd van het einde van het document en vervolgend voor P one gezet. Hierdoor krijg je de volgorde three, one, two.
+
+Met `replaceNode` kun je een node vervangen met een andere. De vervangen node moet een child zijn van het element waarop het geroepen wordt.
