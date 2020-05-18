@@ -41,20 +41,24 @@ Ook al laat het voorbeeld alleen 1 link van elk type zien, elke node heeft een p
 **Finding elements**  
 Op deze manier kun je de eerste link in een document vinden:
 
-`Let link = document.body.hetElementsByTagName( “a” )[0];`
-`console.log(link.href);`
+```javascript
+Let link = document.body.hetElementsByTagName( “a” )[0];
+console.log(link.href);
+```
 
 Alle element nodes hebben een `getElementsByTagName` methode die alle elementen verzamelt met de gegeven tag name die afstammelingen zijn van die node en worden in een array-achtig object gereturnd.
 
 Om een specifieke single node te vinden kun je het een id geven en gebruik je het `document.getElementById`.
 
-`<p>My ostrich Gertrude:</p>`
-`<p><img id="gertrude" src="img/ostrich.png"></p>`
+```html
+<p>My ostrich Gertrude:</p>
+<p><img id="gertrude" src="img/ostrich.png"></p>
 
-`<script>`
-  `let ostrich = document.getElementById("gertrude");`
-  `console.log(ostrich.src);`
-`</script>`
+<script>
+let ostrich = document.getElementById("gertrude");
+console.log(ostrich.src);
+</script>
+```
 
 Een derde methode is de getElementsByClassName en is het zelfde als getElementsById,  alleen wordt er gezocht op classes.
 
@@ -62,15 +66,43 @@ Een derde methode is de getElementsByClassName en is het zelfde als getElementsB
 Bijna alles van de DOM structuur kan veranderd worden. Nodes hebben een remove methode om ze van de huidige parent node te verwijderen. Om een child node toe te voegen aan een element node gebruik je `appendChild`, het wordt dan aan het einde van de lijst met children gezet. Door `insertBefore` te gebruiken kun je een child die je als eerste argument hebt opgegeven voor een ander child zetten die je als tweede argument hebt opgegeven
 
 In code ziet dat er zo uit:  
-`<p>One</p>`  
-`<p>Two</p>`  
-`<p>Three</p>`  
+```html
+<p>One</p>
+<p>Two</p>
+<p>Three</p>
 
-`<script>`
-  `let paragraphs = document.body.getElementsByTagName("p");`
-  `document.body.insertBefore(paragraphs[2], paragraphs[0]);`
-`</script>`
+<script>  
+let paragraphs = document.body.getElementsByTagName("p");
+document.body.insertBefore(paragraphs[2], paragraphs[0]);
+</script>
+```
 
 Een node kan maar op 1 plek in het document bestaan. In het voorbeeld hierboven wordt P three eerst verwijderd van het einde van het document en vervolgend voor P one gezet. Hierdoor krijg je de volgorde three, one, two.
 
 Met `replaceNode` kun je een node vervangen met een andere. De vervangen node moet een child zijn van het element waarop het geroepen wordt.
+
+**Creating nodes**  
+Je kan ook een script schrijven dat alle images in het document vervangt met de alt text die bij de img hoort. Om dit te kunnen doen moet je niet alleen de images verwijderen maar ook een nieuwe text toevoegen op die plek. Je creëert text nodes met `document.createTextNode`
+
+```html
+<p>The <img src="img/cat.png" alt="Cat"> in the
+  <img src="img/hat.png" alt="Hat">.</p>
+
+<p><button onclick="replaceImages()">Replace</button></p> <!--wanneer je op deze button klikt wordt de functie replaceImages uitgevoerd-->
+
+<script>
+  function replaceImages() { //hier maak je een functie aan om de images te vervangen
+    let images = document.body.getElementsByTagName("img"); //variabele images zijn alle img tags in het document
+    for (let i = images.length - 1; i >= 0; i--) {//de loop begint aan het einde van de lijst
+      let image = images[i];//variabele image is een img uit de loop
+      if (image.alt) {
+        let text = document.createTextNode(image.alt);//hier wordt een text node gemaakt van het alt attribuut die bij een img hoort
+        image.parentNode.replaceChild(text, image);
+      }
+    }
+  }
+</script>
+``` 
+De loop die over de images gaat begint aan het einde van de lijst. Dit is omdat de node list die gereturned wordt door een `getElementsByTagName` live is. Dat wil zeggen dat het ge-update wordt als het document veranderd.  
+
+Haverbeke, M. (2011). Eloquent JavaScript. Geraadpleegd van https://eloquentjavascript.net/14_dom.html
