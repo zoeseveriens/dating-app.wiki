@@ -84,14 +84,10 @@ Badoo (z.d.). Geraadpleegd op 30 mei 2020, van https://badoo.com/nl/
 ## Parship
 ![Parship](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/parship.jpg)  
 
-Parship
+Parship is een dating app die zich meer richt op het matchen op basis van persoonlijkheid in plaats van alleen uiterlijk. De app is heel persoonlijk en daarom meer geschikt als je op zoek bent naar een serieuze relatie.
  
 ### User intentions
-* Op zoek naar een relatie
-* Op zoek naar een gesprekspartner
-* Op zoek naar vrienden
-* Op zoek naar een date
-* Nieuwsgierig naar andere gebruikers
+* Op zoek naar een serieuze relatie
 
 ### User search
 * Man op zoek naar vrouw
@@ -107,14 +103,19 @@ Parship
 * Chatten
 * Liken - swipe naar rechts
 * Disliken - swipe naar links
-* 
+* Ijsbreker starten - jullie krijgen allebei 4 foto's te zien waaruit je 1 kiest
+* Fun match versturen - jullie beantwoorden 4 willekeurige meerkeuzevragen
+* Glimlach versturen - laat de ander weten dat je zijn of haar profiel leuk vindt
+* Foto's delen - 1 of meer van je eigen foto's delen, het wordt dus niet meer wazig
 
 ### Pros
-* 
-* 
+* De app is heel persoonlijk
+* Matchen op basis van persoonlijkheid
+* Leuke user actions die andere apps niet hebben
 
 ### Cons
-* 
+* Betaalde versie met meer features
+* Verplichte persoonlijkheidstest van 20 min
 
 
-Parship (z.d.). Geraadpleegd op 30 mei 2020, van https://badoo.com/nl/
+Parship (z.d.). Geraadpleegd op 30 mei 2020, van https://www.parship.nl/
