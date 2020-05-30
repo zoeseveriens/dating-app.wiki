@@ -6,32 +6,41 @@ Door een benchmark te creëren krijg je een overzicht van producten/diensten die
 * [Parship](https://www.parship.nl/)
 * [Badoo](https://badoo.com/nl/) 
  
-![Tinder](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/tinder.png)
+## Tinder
+![Tinder](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/tinder.png)  
 
-## User intentions
+Tinder is een dating app waarmee je een andere persoon liked of disliked gebaseerd op uiterlijk. Het is heel makkelijk in gebruik, swipe naar rechts om iemand te liken en swipe naar links om iemand te disliken. Is de aantrekkingskracht wederzijds? Dan is er een match en kun je met elkaar chatten. De app wordt vooral gebruikt door mensen onder de 30.
+ 
+### User intentions
 * Op zoek naar een relatie
 * Op zoek naar een gesprekspartner
-* Op zoek naar vrienden
+* Op zoek naar vrienden//
 * Op zoek naar een date
 * Op zoek naar sensatie/iets spannends
-* Nieuwsgierig naar andere gebruikers
+* Nieuwsgierig naar andere gebruikers//
 
-## User search
-* Zoeken op eigenschappen
-* Zoeken op woon afstand
+### User search
 * Man op zoek naar vrouw
 * Man op zoek naar man
 * Vrouw op zoek naar man
 * Vrouw op zoek naar vrouw
 
-## User actions
+### User actions
 * Registreren
 * Inloggen
 * Uitloggen
-* Chatten 
-* Foto's sturen
-* Foto's ontvangen
+* Je profiel bijhouden 
+* Chatten
+* Liken - swipe naar rechts
+* Superliken - Kan alleen 1 keer per dag
+* Disliken - swipe naar links
 
-## Playful user interactions
-* Liken
-* Superliken 
+### Pros
+* Makkelijk in gebruik
+* Er zitten veel gebruikers op Tinder
+
+### Cons
+* Je moet betalen voor extra mogelijkheden zoals een like ongedaan maken
+
+
+Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 30 mei 2020, van https://tinder.com/?lang=nl
