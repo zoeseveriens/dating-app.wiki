@@ -13,11 +13,9 @@ Tinder is een dating app waarmee je een andere persoon liked of disliked gebasee
  
 ### User intentions
 * Op zoek naar een relatie
-* Op zoek naar een gesprekspartner
-* Op zoek naar vrienden//
 * Op zoek naar een date
 * Op zoek naar sensatie/iets spannends
-* Nieuwsgierig naar andere gebruikers//
+
 
 ### User search
 * Man op zoek naar vrouw
@@ -40,7 +38,46 @@ Tinder is een dating app waarmee je een andere persoon liked of disliked gebasee
 * Er zitten veel gebruikers op Tinder
 
 ### Cons
-* Je moet betalen voor extra mogelijkheden zoals een like ongedaan maken
+* Premium account - je moet betalen voor meer features
 
 
 Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 30 mei 2020, van https://tinder.com/?lang=nl
+
+## Badoo
+![Badoo](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/badoo.png)  
+
+Badoo is een dating app waar je kan swipen om andere gebruikers te liken of disliken. Het leuke aan Badoo is dat je ook gewoon profielen kan opzoeken of kan kijken naar leden in de buurt wanneer je even geen zin hebt om te swipen.
+ 
+### User intentions
+* Op zoek naar een relatie
+* Op zoek naar een gesprekspartner
+* Op zoek naar vrienden
+* Op zoek naar een date
+* Nieuwsgierig naar andere gebruikers
+
+### User search
+* Man op zoek naar vrouw
+* Man op zoek naar man
+* Vrouw op zoek naar man
+* Vrouw op zoek naar vrouw
+
+### User actions
+* Registreren
+* Inloggen
+* Uitloggen
+* Je profiel bijhouden 
+* Chatten
+* Liken - swipe naar rechts
+* Superliken - Kan alleen 1 keer per dag
+* Disliken - swipe naar links
+* Badoo live - een live video maken of een andere live video bekijken
+
+### Pros
+* Je kan zoeken naar profielen
+* Je kan zoeken naar leden in de buurt
+
+### Cons
+* Badoo premium - betaalde versie met meer features
+
+
+Badoo (z.d.). Geraadpleegd op 30 mei 2020, van https://badoo.com/nl/
