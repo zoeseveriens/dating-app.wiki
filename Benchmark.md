@@ -68,7 +68,6 @@ Badoo is een dating app waar je kan swipen om andere gebruikers te liken of disl
 * Je profiel bijhouden 
 * Chatten
 * Liken - swipe naar rechts
-* Superliken - Kan alleen 1 keer per dag
 * Disliken - swipe naar links
 * Badoo live - een live video maken of een andere live video bekijken
 
@@ -81,3 +80,41 @@ Badoo is een dating app waar je kan swipen om andere gebruikers te liken of disl
 
 
 Badoo (z.d.). Geraadpleegd op 30 mei 2020, van https://badoo.com/nl/
+
+## Parship
+![Parship](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/parship.jpg)  
+
+Parship
+ 
+### User intentions
+* Op zoek naar een relatie
+* Op zoek naar een gesprekspartner
+* Op zoek naar vrienden
+* Op zoek naar een date
+* Nieuwsgierig naar andere gebruikers
+
+### User search
+* Man op zoek naar vrouw
+* Man op zoek naar man
+* Vrouw op zoek naar man
+* Vrouw op zoek naar vrouw
+
+### User actions
+* Registreren
+* Inloggen
+* Uitloggen
+* Je profiel bijhouden 
+* Chatten
+* Liken - swipe naar rechts
+* Disliken - swipe naar links
+* 
+
+### Pros
+* 
+* 
+
+### Cons
+* 
+
+
+Parship (z.d.). Geraadpleegd op 30 mei 2020, van https://badoo.com/nl/
