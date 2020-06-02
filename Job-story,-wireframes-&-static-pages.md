@@ -7,9 +7,9 @@ Wanneer ik nieuwe interesses heb, wil ik deze kunnen toevoegen aan mijn profiel,
 ## Wireframes
 
 ## Static site
-<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/home.png" width="200">
-<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/css.png" width="200">
-<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/edit.png" width="200">
+<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/home.png" width="270">
+<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/css.png" width="270">
+<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/edit.png" width="270">
 
 
 
