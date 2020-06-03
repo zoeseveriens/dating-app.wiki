@@ -10,7 +10,7 @@ Wanneer ik nieuwe interesses heb, wil ik deze kunnen toevoegen aan mijn profiel,
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/wireframe-edit.png" width="300">
 
 ## Static site
-<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/home.png" width="300">
+<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/home-page.png" width="300">
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/css.png" width="300">
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/edit.png" width="300">
 
