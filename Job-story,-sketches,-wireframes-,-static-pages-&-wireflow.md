@@ -1,7 +1,7 @@
 ## Job story  
 Wanneer ik nieuwe interesses heb, wil ik deze kunnen toevoegen aan mijn profiel, zodat mijn profiel altijd up to date is.
 
-## Schetsen
+## Sketches
 ![image](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/sketches.png)
 
 ## Wireframes
@@ -9,10 +9,15 @@ Wanneer ik nieuwe interesses heb, wil ik deze kunnen toevoegen aan mijn profiel,
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/wireframe-account.png" width="300">
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/wireframe-edit.png" width="300">
 
-## Static site
+## Static pages
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/home-page.png" width="300">
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/css.png" width="300">
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/edit.png" width="300">
+
+## Wireflow
+
+![wireflow](https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/wireflow.png)
+
 
 
 
