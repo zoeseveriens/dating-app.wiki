@@ -2,7 +2,7 @@
 
 <img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/vscode.png" width="900">
 
-De code editor die ik gekozen heb ik VS Code. De reden hiervoor is omdat deze editor een ingebouwde terminal heeft wat heel chill werkt met back-end 
+De code editor die ik gekozen heb ik VS Code. De reden hiervoor is omdat deze editor een ingebouwde terminal heeft wat heel chill werkt met back-end. Ik heb ook voor een licht thema gekozen, omdat ik dat persoonlijk fijner vind werken en het leest makkelijker.
 
 ### Extentions
 Een extention die ik erbij het geïnstalleerd is `beautify`, deze extention zorgt ervoor dat code automatisch ingesprongen wordt. Dit maakt je code netter en overzichtelijker.
