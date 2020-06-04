@@ -1,7 +1,7 @@
 **Project Tech**  
 * [Benchmark](https://github.com/zoeseveriens/dating-app/wiki/Benchmark) 
 * [Styleguide](https://github.com/zoeseveriens/dating-app/wiki/Style-guide)
-* [Jobstory, wireframes & static pages](https://github.com/zoeseveriens/dating-app/wiki/Job-story,-wireframes-&-static-pages) 
+* [Jobstory, sketches, wireframes, static pages & wireflow](https://github.com/zoeseveriens/dating-app/wiki/Job-story,-wireframes-&-static-pages) 
 * [Research](https://github.com/zoeseveriens/dating-app/wiki/Research-code-standards-&-code-style)  
    
 **Front-end Development** 
