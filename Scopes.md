@@ -90,3 +90,5 @@ function outerFunction () {
 }
 ```
 
+Liew, Z. (2019, 16 januari). JavaScript Scope and Closures. Geraadpleegd op 13 juni 2020, van https://css-tricks.com/javascript-scope-closures/
+
