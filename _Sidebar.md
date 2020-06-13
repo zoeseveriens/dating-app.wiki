@@ -8,5 +8,6 @@
 * [Progressive Enhancement](https://github.com/zoeseveriens/dating-app/wiki/Progressive-enhancement) 
 * [Code Plan](https://github.com/zoeseveriens/dating-app/wiki/Code-Plan) 
 * [Eloquent JavaScript Chapters](https://github.com/zoeseveriens/dating-app/wiki/Eloquent-JavaScript-Chapters)   
+* [Scopes & Closures](https://github.com/zoeseveriens/dating-app/wiki/Scopes-&-Closures)
 
 **Back-end Development** 
