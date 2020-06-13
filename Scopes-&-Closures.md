@@ -110,8 +110,8 @@ sayMyName();  // Hello, John! Welcome!
 
 De functie `sayName()` heeft zijn eigen local scope met de variabele `welcome` en heeft ook toegang tot de buitenste functie `buildName()` met variabale `greeting`.
 
-Liew, Z. (2019, 16 januari). JavaScript Scope and Closures. Geraadpleegd op 13 juni 2020, van https://css-tricks.com/javascript-scope-closures/
+_Liew, Z. (2019, 16 januari). JavaScript Scope and Closures. Geraadpleegd op 13 juni 2020, van https://css-tricks.com/javascript-scope-closures/_
 
-Closures in Javascript for beginners. (2018). Geraadpleegd op 13 juni 2020, van https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners
+_Closures in Javascript for beginners. (2018). Geraadpleegd op 13 juni 2020, van https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners_
 
 
