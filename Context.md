@@ -18,7 +18,7 @@ JavaScript begint met het uitvoeren van de code.
 ### Call stack
 JavaScript gebruikt een **call stack** om execution contexts te beheren, omdat het maar één taak tegelijk kan uitvoeren. Er zijn twee execution contexts: de Global Execution Context en Function Execution Context.  
 
-Wanneer je een script uitvoert creëert JavaScript een Global Execution context en duwt deze bovenop de call stack.  
+De Global Execution Context wordt gecreëerd voordat de code wordt uitgevoerd. JavaScript duwt deze vervolgens bovenop de call stack.
 
 Wanneer een functie geroepen wordt creëert JavaScript een Function Execution Context voor de functie, duwt deze bovenop de call stack en begint met het uitvoeren van de functie.  
 
@@ -54,4 +54,6 @@ _https://www.javascripttutorial.net/javascript-call-stack/_
 _https://www.javascripttutorial.net/javascript-execution-context/_
 
 _http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=The%20Execution%20Context,and%20functions%20into%20memory%20space._
+
+_https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6_
 
