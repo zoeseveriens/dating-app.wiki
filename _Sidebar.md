@@ -10,6 +10,6 @@
 * [Eloquent JavaScript Chapters](https://github.com/zoeseveriens/dating-app/wiki/Eloquent-JavaScript-Chapters)   
 * [Scopes & Closures](https://github.com/zoeseveriens/dating-app/wiki/Scopes-&-Closures)
 * [Hoisting](https://github.com/zoeseveriens/dating-app/wiki/Hoisting)
-* [Assessment 2] (https://github.com/zoeseveriens/FE-Assessment-2)
+* [Assessment 2](https://github.com/zoeseveriens/FE-Assessment-2)
 
 **Back-end Development** 
