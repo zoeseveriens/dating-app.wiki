@@ -13,3 +13,4 @@
 * [Assessment 2](https://github.com/zoeseveriens/FE-Assessment-2)
 
 **Back-end Development** 
+* [Topic - deploy](https://github.com/zoeseveriens/dating-app/wiki/topic-deploy)
