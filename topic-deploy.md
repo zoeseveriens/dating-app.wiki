@@ -15,3 +15,21 @@ Als laatst verander je `.env_sample` naar `.env`, je ziet nu ook een klein slotj
 * Je code op Git synchroniseert niet automatisch met Glitch, je moet je files dus steeds opnieuw uploaden 
 ***
 ## Heroku
+
+### Download & installeer Heroku CLI
+Voer de volgende commands uit in je terminal  
+`$ brew tap heroku/brew && brew install heroku`  
+`$ heroku login`
+
+### Maak een nieuwe app aan
+Ingelogd op Heroku ga je naar _New > Create new app > vul de data in > Create_
+
+
+### Voeg heroku remote toe aan bestaande Git repository
+`$ heroku git:remote -a <app naam>`
+
+### Push files naar master branch op Heroku
+`$ git push heroku master`
+
+### Connect to GitHub
+
