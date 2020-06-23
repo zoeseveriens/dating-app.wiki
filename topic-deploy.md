@@ -39,11 +39,32 @@ Voer de volgende commands uit in je terminal
 Ingelogd op heroku.com ga je naar _New > Create new app > vul de data in > Create_
 
 ### Voeg heroku remote toe aan bestaande Git repository
-`$ heroku git:remote -a <app naam>`
+`$ heroku git:remote -a <app naam van heroku>`
 
 ### Push files naar master branch op Heroku
 `$ git push heroku master`
 
-_https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/_
+### .env variabelen
+De variabelen in je `.env` worden niet meegestuurd naar Heroku, het is dus belangrijk aan te geven wat deze variabelen zijn.
 
+Op heroku.com _ga naar je app > Settings > Reveal config var > vul de KEY en VALUE in > Add_
+<img src="https://github.com/zoeseveriens/dating-app/blob/master/wiki-img/config.png" width="900">
+
+**Pros**
+* Je kan nog steeds Git gebruiken om data te pushen en pullen, ook kun je tegelijk naar Heroku pushen
+
+**Cons**
+* Er kan ondertussen veel fout gaan aangezien je veel stappen moet ondernemen
+
+***
+
+### Bronnen
+
+_FreeCodeCamp. (2018, 29 augustus). How to deploy a NodeJS app to Heroku from Github (without installing Heroku on your machine). Geraadpleegd op 23 juni 2020, van https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/_
+
+_Heroku Dev Center. (z.d.). Set up. Geraadpleegd op 23 juni 2020, van https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up_
+
+_Heroku Dev Center. (z.d.). Define a Procfile. Geraadpleegd op 23 juni 2020, van https://devcenter.heroku.com/articles/getting-started-with-nodejs#define-a-procfile_
+
+_The Coding Train. (2019, 28 juni). 3.5 Web Application Deployment (Glitch and Heroku) - Working with Data and APIs in JavaScript. Geraadpleegd op 23 juni 2020, van https://youtu.be/Rz886HkV1j4_
 
