@@ -16,14 +16,27 @@ Als laatst verander je `.env_sample` naar `.env`, je ziet nu ook een klein slotj
 ***
 ## Heroku
 
+### PORT
+Heroku gebruikt een eigen port, deze wordt willekeurig gekozen wanneer je de server opstart. Als je je port van te voren al aangeeft kan die port misschien niet beschikbaar zijn. Hierdoor is het belangrijk om in de server het volgende aan te geven
+```javascript
+.listen(process.env.PORT || 3000)
+```
+Door `||` te gebruiken kun je alsnog een een eigen port aangeven. `||` staat voor 'of'.
+
+### Procfile
+Maak een nieuwe file aan genaamd `Procfile` en plak het volgende erin:   
+`web: node <naam van server file>`  
+In ons project is dat dus    
+`web: node index.js`  
+Dit is belangrijk want Heroku moet weten welk command uitgevoerd moet worden om je app te starten.
+
 ### Download & installeer Heroku CLI
 Voer de volgende commands uit in je terminal  
 `$ brew tap heroku/brew && brew install heroku`  
 `$ heroku login`
 
 ### Maak een nieuwe app aan
-Ingelogd op Heroku ga je naar _New > Create new app > vul de data in > Create_
-
+Ingelogd op heroku.com ga je naar _New > Create new app > vul de data in > Create_
 
 ### Voeg heroku remote toe aan bestaande Git repository
 `$ heroku git:remote -a <app naam>`
@@ -31,5 +44,6 @@ Ingelogd op Heroku ga je naar _New > Create new app > vul de data in > Create_
 ### Push files naar master branch op Heroku
 `$ git push heroku master`
 
-### Connect to GitHub
+_https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/_
+
 
